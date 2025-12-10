@@ -1,0 +1,23 @@
+{
+  "files": {
+    "main.css": "/Youtube-Clone/static/css/main.1b88698c.css",
+    "main.js": "/Youtube-Clone/static/js/main.234587e7.js",
+    "static/media/avatar-04.png": "/Youtube-Clone/static/media/avatar-04.5cde1a1b7dffd9b9f83a.png",
+    "static/media/person.png": "/Youtube-Clone/static/media/person.3a2249a07dd80a9c36a4.png",
+    "static/media/avatar-03.png": "/Youtube-Clone/static/media/avatar-03.9bcc1e0b675edf836ed9.png",
+    "static/media/avatar-02.png": "/Youtube-Clone/static/media/avatar-02.cc9c983a8f12aab07b5f.png",
+    "static/media/twocard.jpg": "/Youtube-Clone/static/media/twocard.423621a729bf38412c41.jpg",
+    "static/media/avatar-01.png": "/Youtube-Clone/static/media/avatar-01.0e35f1b657d699ca4e25.png",
+    "static/media/sevencard.jpg": "/Youtube-Clone/static/media/sevencard.2d68d15921c057900406.jpg",
+    "static/media/eightcard.jpg": "/Youtube-Clone/static/media/eightcard.71c0fda1bcc6fd640fa0.jpg",
+    "static/media/ninecard.jpg": "/Youtube-Clone/static/media/ninecard.04e305f13f68fa75f1a7.jpg",
+    "static/media/tencard.jpg": "/Youtube-Clone/static/media/tencard.a7de0b706f8d3820a9fb.jpg",
+    "index.html": "/Youtube-Clone/index.html",
+    "main.1b88698c.css.map": "/Youtube-Clone/static/css/main.1b88698c.css.map",
+    "main.234587e7.js.map": "/Youtube-Clone/static/js/main.234587e7.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1b88698c.css",
+    "static/js/main.234587e7.js"
+  ]
+}
